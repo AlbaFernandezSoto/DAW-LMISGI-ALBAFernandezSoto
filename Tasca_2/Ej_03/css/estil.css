@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: beige;
+    color:black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/*enlaces de menu de navegacion*/
+nav a {
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/*Efecto al pasar el raton*/
+nav a:hover {
+    color: pink;
+}
+
+/* Cuerpo principal */
+main {
+    padding: 20px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: beige;
+    color: black;
+}
+
+/*listas*/
+li {
+    margin-bottom: 5px;
+}
+
+
+/*Imagenes y videos*/
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: Beige;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
